@@ -36,5 +36,5 @@ The reason CRISPR interests me is that biotechnology did not invent the underlyi
 
 ## Publication links
 
-Add the URL of your matching Medium article after publication. Keep this as a paper-review and educational-analysis entry rather than presenting it as original scientific research.
+https://biodecoded27.medium.com/crispr-the-molecular-scissors-that-changed-biology-a237a0ab93b0
 
